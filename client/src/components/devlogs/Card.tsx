@@ -53,6 +53,8 @@ export function DevlogCard({ devlog, project, user }: DevlogCardProps) {
 					<img
 						src={devlog.attachments[current]}
 						className={"w-full aspect-auto object-fill"}
+						loading="lazy"
+						decoding="async"
 					/>
 
 					{devlog.attachments.length > 1 && (
